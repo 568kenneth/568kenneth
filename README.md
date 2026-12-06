@@ -1,7 +1,7 @@
 
 # Hi, I'm Eburison Kenneth 👋
 
-### Petroleum Engineering | Reservoir Engineering | Machine Learning
+<h3 align="center">Petroleum Engineering | Reservoir Engineering | Machine Learning</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Petroleum+Engineering+Graduate;Reservoir+Engineering+%26+Data+Science;Machine+Learning+for+Energy+Applications;Turning+Engineering+Data+into+Insights" alt="Typing SVG" />
