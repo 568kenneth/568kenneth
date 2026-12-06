@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Eburison Kenneth 👋</h1>
 
 <h3 align="center">Petroleum Engineering | Reservoir Engineering | Machine Learning</h3>
@@ -8,22 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="YOUR-LINKEDIN-URL">
+  <a href="https://www.linkedin.com/in/kenneth-eburison-41b851265/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR-EMAIL">
+  <a href="mailto:ekenneth568@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/568kenneth">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
----
-
-
----
-
 
 ---
 
@@ -47,21 +40,20 @@ I am particularly interested in developing computational solutions for productio
 
 ### 🛢️ 1. Explainable Machine Learning for Production Forecasting — Equinor Volve Field
 
-Comparative evaluation of machine learning algorithms for data-based oil production forecasting using the public Equinor Volve field dataset.
+One-day-ahead oil-rate forecasting on the public Equinor Volve field dataset, using ensemble models and explainability methods to identify which production and operating parameters drive the forecasts.
 
-- **Algorithms:** Decision Tree, Random Forest, XGBoost and Stacking Ensemble
-- **Focus:** Production forecasting, model evaluation and explainability
-- **Tools:** Python, Pandas, Scikit-learn, XGBoost and Matplotlib
+- **Algorithms:** Random Forest and XGBoost, explained with feature importance, permutation importance and SHAP
+- **Focus:** Production forecasting, time-based validation, model evaluation and explainability
+- **Tools:** Python, Pandas, Scikit-learn, XGBoost, SHAP and Matplotlib
 - **Status:** In Progress
 
-[View Project Repository](https://github.com/YOUR-USERNAME/volve-production-forecasting)
+[View Project Repository](https://github.com/568kenneth/volve-production-forecasting)
 
 ### 🌱 2. Carbon Management System Design for Ghana's Petroleum Hub
 
 An engineering project exploring carbon management considerations and potential approaches for Ghana's petroleum and industrial development.
 
-[View Project Repository](https://github.com/YOUR-USERNAME/carbon-management-petroleum-hub)
-
+- **Status:** Repository coming soon
 
 ### 📈 3. Well Pressure Reconstruction
 
@@ -70,23 +62,21 @@ An engineering time-series analysis workflow focused on pressure-data quality as
 - **Focus:** Time-series analysis, anomaly identification and pressure reconstruction
 - **Tools:** Python, Pandas and Matplotlib
 - **Note:** Public demonstrations will use synthetic or authorised data only.
-
-[View Project Repository](https://github.com/YOUR-USERNAME/well-pressure-reconstruction)
+- **Status:** Repository coming soon
 
 ### ⚙️ 4. AI-Based Predictive Maintenance for Industrial Pumps
 
 Exploring machine learning applications for equipment monitoring, abnormal behaviour identification and predictive maintenance.
 
-[View Project Repository](https://github.com/YOUR-USERNAME/predictive-maintenance-pumps)
+- **Status:** Repository coming soon
 
 ### 🌍 5. Air Quality Classification
 
 A machine learning classification project focused on analysing environmental data and developing models to classify air-quality conditions.
 
-[View Project Repository](https://github.com/YOUR-USERNAME/air-quality-classification)
+- **Status:** Repository coming soon
 
 ---
-
 
 ## 🛠️ Technical Skillset
 
@@ -117,7 +107,18 @@ A machine learning classification project focused on analysing environmental dat
 - Reservoir Characterisation
 - Petroleum Data Analysis
 
+### 🧰 Engineering Software
+
+- Prosper (well performance and IPR/TPR analysis)
+- HYSYS (beginner)
+- Eclipse (beginner)
+
 ### 📊 Other Technical Tools
+
+- Jupyter Notebook
+- Git and GitHub
+- Microsoft Excel
+- SQL (beginner)
 
 ---
 
@@ -149,8 +150,8 @@ I am interested in connecting with petroleum engineers, researchers, data scient
 
 I welcome discussions around research opportunities, technical collaboration and early-career opportunities in the energy industry.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
-[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenneth-eburison-41b851265/)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ekenneth568@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/568kenneth)
 
 ---
