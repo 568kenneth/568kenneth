@@ -49,19 +49,21 @@ One-day-ahead oil-rate forecasting on the public Equinor Volve field dataset, us
 
 [View Project Repository](https://github.com/568kenneth/volve-production-forecasting)
 
-### 🌱 2. Carbon Management System Design for Ghana's Petroleum Hub
+### 💧 2. Water and Gas Breakthrough Analysis — Equinor Volve Producers
+
+Screening of five Volve oil producers for water and gas breakthrough using water cut and gas-oil ratio, with shut-in event analysis to separate operating changes from reservoir trends, and a check on whether the gas data can be trusted.
+
+- **Methods:** Water cut and GOR indicators, breakthrough onset detection, shut-in before/after comparison, year-by-year classification
+- **Findings:** Water breakthrough in all five producers; no gas breakthrough at field level; well-level gas data appears allocated
+- **Tools:** Python, Pandas, NumPy and Matplotlib
+- **Status:** Completed
+
+[View Project Repository](https://github.com/568kenneth/volve-water-gas-breakthrough-analysis)
+
+### 🌱 3. Carbon Management System Design for Ghana's Petroleum Hub
 
 An engineering project exploring carbon management considerations and potential approaches for Ghana's petroleum and industrial development.
 
-- **Status:** Repository coming soon
-
-### 📈 3. Well Pressure Reconstruction
-
-An engineering time-series analysis workflow focused on pressure-data quality assessment, identifying abnormal readings and exploring relationships between related wells.
-
-- **Focus:** Time-series analysis, anomaly identification and pressure reconstruction
-- **Tools:** Python, Pandas and Matplotlib
-- **Note:** Public demonstrations will use synthetic or authorised data only.
 - **Status:** Repository coming soon
 
 ### ⚙️ 4. AI-Based Predictive Maintenance for Industrial Pumps
@@ -75,6 +77,15 @@ Exploring machine learning applications for equipment monitoring, abnormal behav
 A machine learning classification project focused on analysing environmental data and developing models to classify air-quality conditions.
 
 - **Status:** Repository coming soon
+
+### 📈 6. Well Pressure Reconstruction
+
+An engineering time-series analysis workflow focused on pressure-data quality assessment, identifying abnormal readings and exploring relationships between related wells.
+
+- **Focus:** Time-series analysis, anomaly identification and pressure reconstruction
+- **Tools:** Python, Pandas and Matplotlib
+- **Note:** Public demonstrations will use synthetic or authorised data only.
+- **Status:** Planned
 
 ---
 
