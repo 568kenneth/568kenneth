@@ -1,10 +1,10 @@
 
-# Hi, I'm Eburison Kenneth 👋
+<h1 align="center">Hi, I'm Eburison Kenneth 👋</h1>
 
 <h3 align="center">Petroleum Engineering | Reservoir Engineering | Machine Learning</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Petroleum+Engineering+Graduate;Reservoir+Engineering+%26+Data+Science;Machine+Learning+for+Energy+Applications;Turning+Engineering+Data+into+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Petroleum+Engineering+Graduate;Reservoir+Engineering+%26+Data+Science;Machine+Learning+for+Energy+Applications;Turning+Engineering+Data+into+Insights" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -18,6 +18,9 @@
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+---
+
 
 ---
 
@@ -83,15 +86,26 @@ A machine learning classification project focused on analysing environmental dat
 
 ---
 
+
 ## 🛠️ Technical Skillset
 
 ### 🐍 Programming & Data Analysis
 
-\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+</p>
 
 ### 🤖 Machine Learning
 
-\<p> \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Time_Series_Analysis-167D9A?style=for-the-badge](https://img.shields.io/badge/Time_Series_Analysis-167D9A?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Predictive_Modeling-286B9B?style=for-the-badge](https://img.shields.io/badge/Predictive_Modeling-286B9B?style=for-the-badge)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Time_Series_Analysis-167D9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Predictive_Modeling-286B9B?style=for-the-badge" />
+</p>
 
 ### 🛢️ Petroleum Engineering
 
@@ -103,8 +117,6 @@ A machine learning classification project focused on analysing environmental dat
 - Petroleum Data Analysis
 
 ### 📊 Other Technical Tools
-
-\<p> \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SQL-Basic-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-Basic-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
 
 ---
 
@@ -132,16 +144,16 @@ October – November 2025
 
 ## 🤝 Let's Connect
 
-I am interested in connecting with petroleum engineers, researchers, data scientists, energy professionals and organisations working at the intersection of engineering and technology.
+I am interested in connecting with petroleum engineers, researchers, data scientists and energy professionals working at the intersection of engineering and technology.
 
 I welcome discussions around research opportunities, technical collaboration and early-career opportunities in the energy industry.
 
-\<p align="center">   \<a href="YOUR-LINKEDIN-URL">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>   \<a href="mailto\:YOUR-EMAIL">\<img src="[https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge\&logo=gmail)" />\</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/568kenneth)
 
-\<div align="center">
+---
 
 **Petroleum Engineering × Reservoir Engineering × Machine Learning**
 
 *Turning engineering data into meaningful insights.*
-
-\</div>
