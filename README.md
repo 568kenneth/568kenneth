@@ -56,7 +56,14 @@ Comparative evaluation of machine learning algorithms for data-based oil product
 
 [View Project Repository](https://github.com/YOUR-USERNAME/volve-production-forecasting)
 
-### 📈 2. Well Pressure Reconstruction
+### 🌱 2. Carbon Management System Design for Ghana's Petroleum Hub
+
+An engineering project exploring carbon management considerations and potential approaches for Ghana's petroleum and industrial development.
+
+[View Project Repository](https://github.com/YOUR-USERNAME/carbon-management-petroleum-hub)
+
+
+### 📈 3. Well Pressure Reconstruction
 
 An engineering time-series analysis workflow focused on pressure-data quality assessment, identifying abnormal readings and exploring relationships between related wells.
 
@@ -65,12 +72,6 @@ An engineering time-series analysis workflow focused on pressure-data quality as
 - **Note:** Public demonstrations will use synthetic or authorised data only.
 
 [View Project Repository](https://github.com/YOUR-USERNAME/well-pressure-reconstruction)
-
-### 🌱 3. Carbon Management System Design for Ghana's Petroleum Hub
-
-An engineering project exploring carbon management considerations and potential approaches for Ghana's petroleum and industrial development.
-
-[View Project Repository](https://github.com/YOUR-USERNAME/carbon-management-petroleum-hub)
 
 ### ⚙️ 4. AI-Based Predictive Maintenance for Industrial Pumps
 
