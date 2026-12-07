@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="offshore-rig-banner.png"
+       width="100%"
+       height="300"
+       style="object-fit: cover;"
+       alt="Offshore oil rig banner">
+</p>
+
 <h1 align="center">Hi, I'm Eburison Kenneth 👋</h1>
 
 <h3 align="center">Petroleum Engineering | Reservoir Engineering | Machine Learning</h3>
