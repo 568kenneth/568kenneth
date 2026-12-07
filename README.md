@@ -76,7 +76,7 @@ End-to-end demonstration on simulated pump sensor data: cleaning, feature engine
 - **Focus:** Condition-based maintenance, asset-wise validation, and honest evaluation of alert thresholds
 - **Tools:** Python, Pandas, Scikit-learn, XGBoost, Plotly, Streamlit and SQLite
 - **Data:** Simulated
-- **Status:** Completed demonstration
+- **Status:** Completed
 
 [View Project Repository](https://github.com/568kenneth/pump-predictive-maintenance)
 
