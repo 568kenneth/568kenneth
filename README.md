@@ -68,32 +68,23 @@ Screening of five Volve oil producers for water and gas breakthrough using water
 
 [View Project Repository](https://github.com/568kenneth/volve-water-gas-breakthrough-analysis)
 
-### 🌱 3. Carbon Management System Design for Ghana's Petroleum Hub
+### ⚙️ 3. AI-Based Predictive Maintenance for Industrial Pumps
 
-An engineering project exploring carbon management considerations and potential approaches for Ghana's petroleum and industrial development.
+End-to-end demonstration on simulated pump sensor data: cleaning, feature engineering, failure-risk models, a leave-one-pump-out evaluation and an interactive Streamlit dashboard with a replay slider.
 
-- **Status:** Repository coming soon
+- **Models:** Logistic Regression, Random Forest, XGBoost and Isolation Forest
+- **Focus:** Condition-based maintenance, asset-wise validation, and honest evaluation of alert thresholds
+- **Tools:** Python, Pandas, Scikit-learn, XGBoost, Plotly, Streamlit and SQLite
+- **Data:** Simulated
+- **Status:** Completed demonstration
 
-### ⚙️ 4. AI-Based Predictive Maintenance for Industrial Pumps
+[View Project Repository](https://github.com/568kenneth/pump-predictive-maintenance)
 
-Exploring machine learning applications for equipment monitoring, abnormal behaviour identification and predictive maintenance.
-
-- **Status:** Repository coming soon
-
-### 🌍 5. Air Quality Classification
+### 🌍 4. Air Quality Classification
 
 A machine learning classification project focused on analysing environmental data and developing models to classify air-quality conditions.
 
 - **Status:** Repository coming soon
-
-### 📈 6. Well Pressure Reconstruction
-
-An engineering time-series analysis workflow focused on pressure-data quality assessment, identifying abnormal readings and exploring relationships between related wells.
-
-- **Focus:** Time-series analysis, anomaly identification and pressure reconstruction
-- **Tools:** Python, Pandas and Matplotlib
-- **Note:** Public demonstrations will use synthetic or authorised data only.
-- **Status:** Planned
 
 ---
 
