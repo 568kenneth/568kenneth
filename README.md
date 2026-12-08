@@ -134,18 +134,6 @@ End-to-end demonstration on simulated pump sensor data: cleaning, feature engine
 
 ---
 
-## 🤝 Let's Connect
-
-I am interested in connecting with petroleum engineers, researchers, data scientists and energy professionals working at the intersection of engineering and technology.
-
-I welcome discussions around research opportunities, technical collaboration and early-career opportunities in the energy industry.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenneth-eburison-41b851265/)
-[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ekenneth568@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/568kenneth)
-
----
-
 **Petroleum Engineering × Reservoir Engineering × Machine Learning**
 
 *Turning engineering data into meaningful insights.*
