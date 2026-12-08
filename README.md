@@ -132,18 +132,6 @@ A machine learning classification project focused on analysing environmental dat
 
 ---
 
-## 🎓 Education & Industry Experience
-
-**BSc Petroleum Engineering**
-Kwame Nkrumah University of Science and Technology (KNUST)
-January 2023 – September 2026
-
-**Reservoir Engineering Intern**
-Tullow Oil Ghana
-October – November 2025
-
----
-
 ## 🌱 Current Technical Interests
 
 - Applying machine learning to reservoir engineering problems.
