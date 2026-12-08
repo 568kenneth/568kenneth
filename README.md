@@ -80,12 +80,6 @@ End-to-end demonstration on simulated pump sensor data: cleaning, feature engine
 
 [View Project Repository](https://github.com/568kenneth/pump-predictive-maintenance)
 
-### 🌍 4. Air Quality Classification
-
-A machine learning classification project focused on analysing environmental data and developing models to classify air-quality conditions.
-
-- **Status:** Repository coming soon
-
 ---
 
 ## 🛠️ Technical Skillset
