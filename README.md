@@ -30,11 +30,9 @@
 
 ## 👨‍💻 About Me
 
-I am a **Petroleum Engineering graduate from Kwame Nkrumah University of Science and Technology (KNUST)** with a strong interest in reservoir engineering, subsurface evaluation and the application of machine learning to petroleum engineering challenges.
+I am a **Petroleum Engineering graduate** with a strong interest in reservoir engineering, subsurface evaluation and the application of machine learning to petroleum engineering challenges.
 
 My interests lie at the intersection of **petroleum engineering, computational modelling and data science**. I enjoy exploring engineering datasets, developing predictive models and using data-driven techniques to understand subsurface behaviour and support better engineering decisions.
-
-Through my industry exposure at **Tullow Oil Ghana**, I developed a stronger interest in reservoir engineering and the use of technical data to address practical petroleum engineering problems.
 
 I am particularly interested in developing computational solutions for production forecasting, reservoir characterisation, production optimisation and energy-sector challenges.
 
