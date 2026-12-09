@@ -44,14 +44,14 @@ I am particularly interested in developing computational solutions for productio
 
 ## 🔭 Featured Engineering Projects
 
-### 🛢️ 1. Explainable Machine Learning for Production Forecasting — Equinor Volve Field
+### 🛢️ 1. One-Day-Ahead Oil Rate Forecasting with Random Forest and XGBoost, Equinor Volve Field.
 
 One-day-ahead oil-rate forecasting on the public Equinor Volve field dataset, using ensemble models and explainability methods to identify which production and operating parameters drive the forecasts.
 
 - **Algorithms:** Random Forest and XGBoost, explained with feature importance, permutation importance and SHAP
 - **Focus:** Production forecasting, time-based validation, model evaluation and explainability
 - **Tools:** Python, Pandas, Scikit-learn, XGBoost, SHAP and Matplotlib
-- **Status:** In Progress
+- **Status:** Completed
 
 [View Project Repository](https://github.com/568kenneth/volve-production-forecasting)
 
