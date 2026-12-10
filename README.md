@@ -112,7 +112,8 @@ End-to-end demonstration on simulated pump sensor data: cleaning, feature engine
 ### 🧰 Engineering Software
 
 - Prosper (well performance and IPR/TPR analysis)
-- HYSYS (beginner)
+- HYSYS
+- AutoCAD 
 - Eclipse (beginner)
 
 ### 📊 Other Technical Tools
