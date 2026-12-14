@@ -57,11 +57,11 @@ One-day-ahead oil-rate forecasting on the public Equinor Volve field dataset, us
 
 ### 💧 2. Water and Gas Breakthrough Analysis — Equinor Volve Producers
 
-Screening of five Volve oil producers for water and gas breakthrough using water cut and gas-oil ratio, with shut-in event analysis to separate operating changes from reservoir trends, and a check on whether the gas data can be trusted.
+Audited and cleaned the Volve daily production data, then screened five oil producers for water and gas breakthrough using water cut and gas-oil ratio. Each breakthrough date is reported with a sensitivity window and a confidence rating, and shut-in events are analysed to separate operating changes from reservoir trends.
 
-- **Methods:** Water cut and GOR indicators, breakthrough onset detection, shut-in before/after comparison, year-by-year classification
-- **Findings:** Water breakthrough in all five producers; no gas breakthrough at field level; well-level gas data appears allocated
-- **Tools:** Python, Pandas, NumPy and Matplotlib
+- **Methods:** Data audit and rule-based cleaning with validation checks, water cut and GOR indicators, breakthrough onset detection with a threshold and persistence sensitivity grid, shut-in before/after screening, test of whether well-level gas is allocated
+- **Findings:** Sustained water-cut rise in all five producers, but only F-12's onset date was robust under sensitivity and operating-event checks (High confidence); no gas breakthrough at field level (largest GOR rise +12%, below the 20% warning level); well-level gas data appears allocated
+- **Tools:** Python, Pandas, NumPy, Matplotlib and Jupyter
 - **Status:** Completed
 
 [View Project Repository](https://github.com/568kenneth/volve-water-gas-breakthrough-analysis)
